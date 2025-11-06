@@ -1,0 +1,112 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.5",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.5",
+      "isInstalled": true,
+      "creationTime": "11/05/2025 11:46:39 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "AbpProject.Application": {
+      "path": "src/AbpProject.Application/AbpProject.Application.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.Application.Tests": {
+      "path": "test/AbpProject.Application.Tests/AbpProject.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpProject.Domain.Shared": {
+      "path": "src/AbpProject.Domain.Shared/AbpProject.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.Application.Contracts": {
+      "path": "src/AbpProject.Application.Contracts/AbpProject.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.HttpApi": {
+      "path": "src/AbpProject.HttpApi/AbpProject.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.HttpApi.Client": {
+      "path": "src/AbpProject.HttpApi.Client/AbpProject.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.Web": {
+      "path": "src/AbpProject.Web/AbpProject.Web.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.Web.Tests": {
+      "path": "test/AbpProject.Web.Tests/AbpProject.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpProject.EntityFrameworkCore.Tests": {
+      "path": "test/AbpProject.EntityFrameworkCore.Tests/AbpProject.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpProject.EntityFrameworkCore": {
+      "path": "src/AbpProject.EntityFrameworkCore/AbpProject.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.TestBase": {
+      "path": "test/AbpProject.TestBase/AbpProject.TestBase.abppkg",
+      "folder": "test"
+    },
+    "AbpProject.Domain.Tests": {
+      "path": "test/AbpProject.Domain.Tests/AbpProject.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "AbpProject.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/AbpProject.HttpApi.Client.ConsoleTestApp/AbpProject.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "AbpProject.DbMigrator": {
+      "path": "src/AbpProject.DbMigrator/AbpProject.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "AbpProject.Domain": {
+      "path": "src/AbpProject.Domain/AbpProject.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}

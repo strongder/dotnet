@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\common.props" />
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AbpProject</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AbpProject.Domain\AbpProject.Domain.csproj" />
+    <ProjectReference Include="..\AbpProject.Application.Contracts\AbpProject.Application.Contracts.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Http.Abstractions" Version="2.3.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.12.0" />
+    <PackageReference Include="Volo.Abp.PermissionManagement.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.FeatureManagement.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.SettingManagement.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.Account.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.Identity.Application" Version="9.3.5" />
+    <PackageReference Include="Volo.Abp.TenantManagement.Application" Version="9.3.5" />
+  </ItemGroup>
+
+</Project>
